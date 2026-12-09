@@ -9,7 +9,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U3"
-			(at 23.114 -18.796 0)
+			(at -12.954 -20.066 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20,7 +20,7 @@
 			)
 		)
 		(property "Value" "FT232HL-PowerTop"
-			(at 22.86 -23.622 0)
+			(at -13.208 -24.892 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -87,8 +87,8 @@
 		)
 		(symbol "FT232HL-PowerTop_0_1"
 			(rectangle
-				(start -25.4 46.99)
-				(end 25.4 -60.96)
+				(start -38.1 46.99)
+				(end 31.75 -76.2)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -100,7 +100,7 @@
 		)
 		(symbol "FT232HL-PowerTop_1_1"
 			(pin input line
-				(at -29.21 -26.67 0)
+				(at -41.91 -33.02 0)
 				(length 3.81)
 				(name "XCSI"
 					(effects
@@ -118,7 +118,7 @@
 				)
 			)
 			(pin output line
-				(at -29.21 -34.29 0)
+				(at -41.91 -43.18 0)
 				(length 3.81)
 				(name "XCSO"
 					(effects
@@ -136,7 +136,7 @@
 				)
 			)
 			(pin power_in line
-				(at -13.97 50.8 270)
+				(at -30.48 50.8 270)
 				(length 3.81)
 				(name "VPHY"
 					(effects
@@ -154,7 +154,7 @@
 				)
 			)
 			(pin power_in line
-				(at -10.16 -64.77 90)
+				(at -10.16 -80.01 90)
 				(length 3.81)
 				(name "AGND"
 					(effects
@@ -172,7 +172,7 @@
 				)
 			)
 			(pin input line
-				(at -29.21 -17.78 0)
+				(at -41.91 -17.78 0)
 				(length 3.81)
 				(name "REF"
 					(effects
@@ -190,7 +190,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -29.21 6.35 0)
+				(at -41.91 16.51 0)
 				(length 3.81)
 				(name "DM"
 					(effects
@@ -208,7 +208,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -29.21 3.81 0)
+				(at -41.91 11.43 0)
 				(length 3.81)
 				(name "DP"
 					(effects
@@ -226,7 +226,7 @@
 				)
 			)
 			(pin power_in line
-				(at -11.43 50.8 270)
+				(at -27.94 50.8 270)
 				(length 3.81)
 				(name "VPLL"
 					(effects
@@ -244,7 +244,7 @@
 				)
 			)
 			(pin power_in line
-				(at -7.62 -64.77 90)
+				(at -7.62 -80.01 90)
 				(length 3.81)
 				(name "AGND"
 					(effects
@@ -262,7 +262,7 @@
 				)
 			)
 			(pin power_in line
-				(at -2.54 -64.77 90)
+				(at -2.54 -80.01 90)
 				(length 3.81)
 				(name "GND"
 					(effects
@@ -280,7 +280,7 @@
 				)
 			)
 			(pin power_in line
-				(at 0 -64.77 90)
+				(at 0 -80.01 90)
 				(length 3.81)
 				(name "GND"
 					(effects
@@ -298,7 +298,7 @@
 				)
 			)
 			(pin power_in line
-				(at 10.16 50.8 270)
+				(at 19.05 50.8 270)
 				(length 3.81)
 				(name "VCCIO"
 					(effects
@@ -316,7 +316,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 29.21 38.1 180)
+				(at 35.56 38.1 180)
 				(length 3.81)
 				(name "ADBUS0"
 					(effects
@@ -334,7 +334,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 29.21 35.56 180)
+				(at 35.56 35.56 180)
 				(length 3.81)
 				(name "ADBUS1"
 					(effects
@@ -352,7 +352,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 29.21 33.02 180)
+				(at 35.56 33.02 180)
 				(length 3.81)
 				(name "ADBUS2"
 					(effects
@@ -370,7 +370,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 29.21 30.48 180)
+				(at 35.56 30.48 180)
 				(length 3.81)
 				(name "ADBUS3"
 					(effects
@@ -388,7 +388,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 29.21 27.94 180)
+				(at 35.56 27.94 180)
 				(length 3.81)
 				(name "ADBUS4"
 					(effects
@@ -406,7 +406,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 29.21 25.4 180)
+				(at 35.56 25.4 180)
 				(length 3.81)
 				(name "ADBUS5"
 					(effects
@@ -424,7 +424,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 29.21 22.86 180)
+				(at 35.56 22.86 180)
 				(length 3.81)
 				(name "ADBUS6"
 					(effects
@@ -442,7 +442,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 29.21 20.32 180)
+				(at 35.56 20.32 180)
 				(length 3.81)
 				(name "ADBUS7"
 					(effects
@@ -460,7 +460,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 29.21 15.24 180)
+				(at 35.56 15.24 180)
 				(length 3.81)
 				(name "ACBUS0"
 					(effects
@@ -478,7 +478,7 @@
 				)
 			)
 			(pin power_in line
-				(at 2.54 -64.77 90)
+				(at 2.54 -80.01 90)
 				(length 3.81)
 				(name "GND"
 					(effects
@@ -496,7 +496,7 @@
 				)
 			)
 			(pin power_in line
-				(at 5.08 -64.77 90)
+				(at 5.08 -80.01 90)
 				(length 3.81)
 				(name "GND"
 					(effects
@@ -514,7 +514,7 @@
 				)
 			)
 			(pin power_in line
-				(at 12.7 50.8 270)
+				(at 21.59 50.8 270)
 				(length 3.81)
 				(name "VCCIO"
 					(effects
@@ -532,7 +532,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 29.21 12.7 180)
+				(at 35.56 12.7 180)
 				(length 3.81)
 				(name "ACBUS1"
 					(effects
@@ -550,7 +550,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 29.21 10.16 180)
+				(at 35.56 10.16 180)
 				(length 3.81)
 				(name "ACBUS2"
 					(effects
@@ -568,7 +568,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 29.21 7.62 180)
+				(at 35.56 7.62 180)
 				(length 3.81)
 				(name "ACBUS3"
 					(effects
@@ -586,7 +586,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 29.21 5.08 180)
+				(at 35.56 5.08 180)
 				(length 3.81)
 				(name "ACBUS4"
 					(effects
@@ -604,7 +604,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 29.21 2.54 180)
+				(at 35.56 2.54 180)
 				(length 3.81)
 				(name "ACBUS5"
 					(effects
@@ -622,7 +622,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 29.21 0 180)
+				(at 35.56 0 180)
 				(length 3.81)
 				(name "ACBUS6"
 					(effects
@@ -640,7 +640,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 29.21 -2.54 180)
+				(at 35.56 -2.54 180)
 				(length 3.81)
 				(name "ACBUS7"
 					(effects
@@ -658,7 +658,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 29.21 -5.08 180)
+				(at 35.56 -5.08 180)
 				(length 3.81)
 				(name "ACBUS8"
 					(effects
@@ -676,7 +676,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 29.21 -7.62 180)
+				(at 35.56 -7.62 180)
 				(length 3.81)
 				(name "ACBUS9"
 					(effects
@@ -694,7 +694,7 @@
 				)
 			)
 			(pin input line
-				(at -29.21 -10.16 0)
+				(at -41.91 -10.16 0)
 				(length 3.81)
 				(name "~{RESET}"
 					(effects
@@ -712,7 +712,7 @@
 				)
 			)
 			(pin power_in line
-				(at 7.62 -64.77 90)
+				(at 7.62 -80.01 90)
 				(length 3.81)
 				(name "GND"
 					(effects
@@ -730,7 +730,7 @@
 				)
 			)
 			(pin power_in line
-				(at 10.16 -64.77 90)
+				(at 10.16 -80.01 90)
 				(length 3.81)
 				(name "GND"
 					(effects
@@ -748,7 +748,7 @@
 				)
 			)
 			(pin power_out line
-				(at -29.21 27.94 0)
+				(at -6.35 50.8 270)
 				(length 3.81)
 				(name "VCCA"
 					(effects
@@ -766,7 +766,7 @@
 				)
 			)
 			(pin power_out line
-				(at -29.21 30.48 0)
+				(at -3.81 50.8 270)
 				(length 3.81)
 				(name "VCCCORE"
 					(effects
@@ -784,7 +784,7 @@
 				)
 			)
 			(pin power_out line
-				(at -29.21 33.02 0)
+				(at 10.16 50.8 270)
 				(length 3.81)
 				(name "VCCD"
 					(effects
@@ -802,7 +802,7 @@
 				)
 			)
 			(pin power_in line
-				(at -29.21 38.1 0)
+				(at 13.97 50.8 270)
 				(length 3.81)
 				(name "VREGIN"
 					(effects
@@ -820,7 +820,7 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 -64.77 90)
+				(at -5.08 -80.01 90)
 				(length 3.81)
 				(name "AGND"
 					(effects
@@ -838,7 +838,7 @@
 				)
 			)
 			(pin input line
-				(at -29.21 -39.37 0)
+				(at -41.91 -52.07 0)
 				(length 3.81)
 				(name "TEST"
 					(effects
@@ -856,7 +856,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -29.21 -54.61 0)
+				(at -41.91 -69.85 0)
 				(length 3.81)
 				(name "EEDATA"
 					(effects
@@ -874,7 +874,7 @@
 				)
 			)
 			(pin output line
-				(at -29.21 -52.07 0)
+				(at -41.91 -67.31 0)
 				(length 3.81)
 				(name "EECLK"
 					(effects
@@ -892,7 +892,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -29.21 -49.53 0)
+				(at -41.91 -64.77 0)
 				(length 3.81)
 				(name "EECS"
 					(effects
@@ -910,7 +910,7 @@
 				)
 			)
 			(pin power_in line
-				(at 15.24 50.8 270)
+				(at 24.13 50.8 270)
 				(length 3.81)
 				(name "VCCIO"
 					(effects
@@ -928,7 +928,7 @@
 				)
 			)
 			(pin power_in line
-				(at 12.7 -64.77 90)
+				(at 12.7 -80.01 90)
 				(length 3.81)
 				(name "GND"
 					(effects
@@ -946,7 +946,7 @@
 				)
 			)
 			(pin power_in line
-				(at 15.24 -64.77 90)
+				(at 15.24 -80.01 90)
 				(length 3.81)
 				(name "GND"
 					(effects
