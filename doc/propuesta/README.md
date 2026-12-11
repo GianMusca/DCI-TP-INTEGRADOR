@@ -8,7 +8,7 @@ El módulo permite comunicar una computadora por USB-C con dispositivos SPI o I�
 
 1. Pasar las resistencias R1 a R11 y los capacitores de 100 nF C2, C6, C7, C8 y C9 de 0603 a 0805, conservando sus valores. El mayor tamaño facilita la soldadura y el retrabajo manual.
 2. Usar el **FT232HL en LQFP-48** en lugar del FT232HQ en QFN-48. Los terminales visibles facilitan la inspección y el acceso con el soldador.
-3. Agregar un conector SPI de seis pines y un conector I²C de cuatro pines, ambos de paso 2,54 mm. Cada conector agrupa las señales de su interfaz, 3,3 V y masa.
+3. Incorporar J5 para I²C (2×2) y J6 para SPI (2×3), ambos de paso 2,54 mm. Cada cabecera agrupa las señales del bus, 3,3 V y GND. También se conserva el conector STEMMA QT.
 
 | Conector | Señales |
 | --- | --- |
@@ -17,15 +17,15 @@ El módulo permite comunicar una computadora por USB-C con dispositivos SPI o I�
 
 SPI e I²C comparten pines del FT232H y se usan por turnos. El selector I²C une D1 y D2 para formar SDA. En modo SPI, esos pines se usan por separado como MOSI y MISO. [Distribución de pines de Adafruit](https://learn.adafruit.com/circuitpython-on-any-computer-with-ft232h/pinouts).
 
-## Características previstas
+## Características de la réplica
 
-| Parámetro | Propuesta |
+| Parámetro | Valor |
 | --- | --- |
-| Herramienta de diseño | KiCad |
+| Dimensiones finales | 41 × 32 mm |
 | Capas de cobre | 2 |
 | Cara de montaje | Superior |
-| Componentes | **36**, incluidos los conectores. Son 34 del módulo original más 2 conectores dedicados. |
-| Tamaño de referencia | Aproximadamente 23 × 38 mm para el módulo comercial. El tamaño de la réplica se definirá durante el posicionamiento. |
+| Componentes | 36, incluidos los conectores, más 4 agujeros de montaje |
+
 
 ## Módulo de referencia
 
@@ -40,3 +40,5 @@ Fotografías de Adafruit Industries. [Vista superior original](https://cdn-shop.
 ![Esquemático del módulo Adafruit FT232H USB-C, revisión D](referencia/esquematico-adafruit.png)
 
 Esquemático de Adafruit Industries, revisión D. [Imagen en resolución original](referencia/esquematico-adafruit.png) · [Archivo de diseño de referencia](https://github.com/adafruit/Adafruit-FT232H-Breakout-PCB/blob/78919715d58046e883cc4fe47f90c6634582adf7/Adafruit%20FT232H.sch) · [Créditos del proyecto original](referencia/README-Adafruit.md).
+
+

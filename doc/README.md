@@ -1,3 +1,5 @@
-# Documentación
+# Documentación del trabajo
 
-La propuesta reúne la descripción de la réplica, los cambios previstos y el material de referencia de Adafruit. [Propuesta del trabajo](propuesta/README.md).
+- [Propuesta de réplica](propuesta/README.md) con las modificaciones, las fotografías y el esquemático de Adafruit.
+- [Proyecto KiCad](../pcb/README.md) con el diseño, los parámetros del PCB, el pinout y el resultado de las verificaciones.
+- [Hojas de datos](../info/README.md) de los componentes principales.
