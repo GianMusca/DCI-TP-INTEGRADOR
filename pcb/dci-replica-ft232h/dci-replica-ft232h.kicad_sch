@@ -8891,19 +8891,19 @@
 			)
 		)
 		(pin "6"
-			(uuid "8b413774-ab65-4721-8278-c5e081abe488")
+			(uuid "8b413774-ab65-4721-8278-c5e081abe489")
 		)
 		(pin "2"
 			(uuid "445aacdb-d39b-4f88-8517-85e15bdb8f15")
 		)
 		(pin "5"
-			(uuid "ee3bfa1f-07fe-4065-a345-84a77373b319")
+			(uuid "ee3bfa1f-07fe-4065-a345-84a77373b31a")
 		)
 		(pin "1"
 			(uuid "ebc0280e-9bfb-49d4-89fc-dfcc26e86b98")
 		)
 		(pin "4"
-			(uuid "99dca3b5-759c-4312-b965-40a1c2756e9e")
+			(uuid "99dca3b5-759c-4312-b965-40a1c2756e9f")
 		)
 		(pin "3"
 			(uuid "cdf98c03-9261-4551-a32d-4160c28d0b66")
@@ -9356,7 +9356,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Crystal:Resonator_SMD_Murata_CSTxExxV-3Pin_3.0x1.1mm_HandSoldering"
 			(at 36.83 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -11013,7 +11013,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_QFP:LQFP-48_7x7mm_P0.5mm"
+		(property "Footprint" "LQFP-48_7x7mm_P0.5mm_gm:LQFP-48_7x7mm_P0.5mm"
 			(at 139.7 100.33 0)
 			(hide yes)
 			(show_name no)
