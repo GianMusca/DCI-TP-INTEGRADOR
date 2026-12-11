@@ -4,6 +4,7 @@
   (constraint hole_clearance (min 0.19mm))
   (condition "A.memberOfFootprint('J3') && B.memberOfFootprint('J3') && A.Pad_Type == 'NPTH, mechanical' && (B.Pad_Number == 'A1' || B.Pad_Number == 'A12' || B.Pad_Number == 'B1' || B.Pad_Number == 'B12')"))
 
+
 (rule "J3 - un radio termico en A1 y B12"
   (layer "F.Cu")
   (constraint min_resolved_spokes 1)

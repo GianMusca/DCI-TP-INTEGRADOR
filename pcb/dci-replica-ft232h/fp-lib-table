@@ -1,7 +1,6 @@
 (fp_lib_table
 	(version 7)
 	(lib (name "Button_Switch_CK") (type "KiCad") (uri "${KIPRJMOD}/footprints/Button_Switch_CK.pretty") (options "") (descr "Interruptores C&K del proyecto"))
-	(lib (name "fp-lib-table") (type "Table") (uri "${KIPRJMOD}/fp-lib-table") (options "") (descr ""))
 	(lib (name "LQFP-48_7x7mm_P0.5mm_gm") (type "KiCad") (uri "${KIPRJMOD}/footprints/LQFP-48_7x7mm_P0.5mm_gm.pretty/LQFP-48_7x7mm_P0.5mm_gm.pretty") (options "") (descr ""))
 	(lib (name "LQFP-48_7x7mm_P0.5mm_gm") (type "KiCad") (uri "${KIPRJMOD}/footprints/LQFP-48_7x7mm_P0.5mm_gm.pretty") (options "") (descr ""))
 )
