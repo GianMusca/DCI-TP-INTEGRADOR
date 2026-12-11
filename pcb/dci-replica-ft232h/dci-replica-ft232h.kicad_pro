@@ -254,8 +254,8 @@
           "drill": 0.3
         },
         {
-          "diameter": 0.8,
-          "drill": 0.4
+          "diameter": 0.7,
+          "drill": 0.3
         }
       ],
       "zones_allow_external_fillets": false
@@ -534,7 +534,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.0,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
@@ -589,7 +589,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "dci-replica-ft232h.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
